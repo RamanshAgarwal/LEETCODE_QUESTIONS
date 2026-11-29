@@ -928,6 +928,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/RamanshAgarwal/LEETCODE_QUESTIONS/tree/master/0128-longest-consecutive-sequence) |
+| [2076-process-restricted-friend-requests](https://github.com/RamanshAgarwal/LEETCODE_QUESTIONS/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/RamanshAgarwal/LEETCODE_QUESTIONS/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -937,4 +938,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/RamanshAgarwal/LEETCODE_QUESTIONS/tree/master/1352-product-of-the-last-k-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/RamanshAgarwal/LEETCODE_QUESTIONS/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
